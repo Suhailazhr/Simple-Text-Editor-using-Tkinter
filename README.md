@@ -46,7 +46,7 @@ A minimal text editor built with Python's Tkinter library.
 
 
 
-## Contact
+## Contact Us
 
 Created by [Suhail Azhr] - [https://www.linkedin.com/in/suhail-azhr-525b0b37a/]
 
